@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  /* Modo Claro (Light Theme) */
+  --background: #f8fafc;        /* Fondo general de la app */
+  --card: #ffffff;              /* Fondo de tarjetas, contenedores y modales */
+  --card-border: #e2e8f0;       /* Bordes de tarjetas e inputs */
+  --foreground: #0f172a;        /* Texto principal */
+  --muted: #64748b;             /* Texto secundario / placeholders */
+  
+  --primary: #2563eb;           /* Color primario (botones principales) */
+  --primary-hover: #1d4ed8;     /* Hover de botones principales */
+  
+  --input-bg: #f1f5f9;          /* Fondo de campos de texto */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Modo Oscuro (Dark Theme) - Ideal para Tyquet */
+   --background: #0b0712;      /* Fondo negro/violeta profundo */
+    --card: #150f21;            /* Tarjeta morada noche */
+    --card-border: #2a1e40;     /* Borde violeta oscuro definido */
+    --foreground: #f5f3ff;      /* Texto blanco lavanda brillante */
+    --muted: #a799c4;           /* Texto secundario violeta claro pastel */
+    
+    --primary: #8b5cf6;         /* Morado neón brillante */
+    --primary-hover: #7c3aed;   /* Hover en modo oscuro */
+    
+    --input-bg: #1c142d;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-card: var(--card);
+  --color-card-border: var(--card-border);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-input-bg: var(--input-bg);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
